@@ -88,7 +88,7 @@ export type { EscrowNetwork } from "./types";
 /**
  * Payload / params types
  */
-export type { Distribution } from "./types.payload";
+export type { CrossChainPayout, Distribution } from "./types.payload";
 export type { AttributionHeaders } from "./types.payload";
 export type { SingleReleaseMilestonePayload } from "./types.payload";
 export type { MultiReleaseMilestonePayload } from "./types.payload";

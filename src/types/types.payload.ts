@@ -10,11 +10,26 @@ import type {
 // ----------------- Shared -----------------
 
 /**
- * Address → amount distribution entry (v2 resolve / withdraw).
+ * Address → amount distribution entry (v2 resolve / withdraw). An entry with
+ * `crossChain` is paid as native USDC on another chain through CCTP and needs
+ * no Stellar `address`.
  */
 export type Distribution = {
-  address: string;
+  /** Stellar address. Omit it when the entry has `crossChain`. */
+  address?: string;
   amount: number;
+  crossChain?: CrossChainPayout;
+};
+
+/**
+ * Pays a resolve / withdraw entry on another chain through CCTP. The dispute
+ * resolver picks it when signing; the API sizes Circle's fee. At most 5 such
+ * entries per transaction.
+ */
+export type CrossChainPayout = {
+  destinationDomain: CctpDestinationDomain;
+  /** EVM address (0x...) or, for Solana, a base58 wallet address. */
+  recipientAddress: string;
 };
 
 /**

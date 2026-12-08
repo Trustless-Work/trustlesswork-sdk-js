@@ -50,7 +50,8 @@ export type CctpApiErrorCode =
   | "CCTP_MILESTONE_NOT_FOUND"
   | "CCTP_FORWARDING_FEE_UNAVAILABLE"
   | "CCTP_IRIS_ERROR"
-  | "CCTP_IRIS_UNREACHABLE";
+  | "CCTP_IRIS_UNREACHABLE"
+  | "CCTP_TOO_MANY_CROSS_CHAIN_PAYOUTS";
 
 export type ApiErrorCode =
   | EscrowErrorCode

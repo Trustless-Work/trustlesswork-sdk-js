@@ -162,7 +162,7 @@ Import from `@trustless-work/escrow-js` or `@trustless-work/escrow-js/rest`.
 | `manageMilestones`               | Add / edit milestones                                  |
 | `releaseFunds`                   | Release                                                |
 | `startDispute`                   | Start dispute                                          |
-| `resolveDispute`                 | Resolve dispute (distributions)                        |
+| `resolveDispute`                 | Resolve dispute (distributions, Stellar or `crossChain`) |
 | `withdrawRemainingFunds`         | Withdraw remaining                                     |
 | `sendTransaction`                | Submit signed XDR (`POST /stellar/send-transaction`)   |
 
